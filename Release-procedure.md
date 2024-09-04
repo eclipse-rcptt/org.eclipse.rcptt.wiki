@@ -24,7 +24,7 @@ cd /tmp/reports
    -Xmx8g
 ```
   * Inspect /tmp/reports/p/index.html
-* Update download page (see [Web site update](#web-site-update))
+* [Update download page](https://github.com/eclipse/rcptt-website/commit/17e1c9ede1052a860d040eb6b2e940cfcd3c09d6) (see [Web site update](#web-site-update))
 * [Create next Eclipse portal release](https://projects.eclipse.org/node/7377/create-release)
 * [Bump](https://github.com/eclipse/org.eclipse.rcptt/blob/master/update_version.sh) minor release version in release branch (if not first release from that branch)
 * Merge bump commit to master. Null out bump commit if master is already working on next release. `git pull origin release/version -s ours`
