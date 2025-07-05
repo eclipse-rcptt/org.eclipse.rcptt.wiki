@@ -1,7 +1,7 @@
 * Create a release branch if one does not exists. The branch name must follow format release/<major>.<minor>. Patch version should not be included. Example: release/2.5
 * Wait for a [branch build](https://ci.eclipse.org/rcptt/view/active/job/Pull_requests/job/release%252F2.5/) to pass. Ensure the build passes.
   * There are no Junit test failures.
-  * There are at most two RCPTT test failures.
+  * There are no RCPTT test failures.
 * [Publish release](https://ci.eclipse.org/rcptt/job/release/build)with parameters: GERRIT_REFSPEC = "refs/heads/release/version", MODE = "release"
 * Validate the update site
 ```
