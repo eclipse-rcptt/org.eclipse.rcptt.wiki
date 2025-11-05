@@ -26,6 +26,7 @@ cd /tmp/reports
   * Inspect /tmp/reports/p/index.html
 * [Update download page](https://github.com/eclipse-rcptt/rcptt-website/commit/852c7ef3e572aa9c3338bb478707e28e42356232)
 * [Create next Eclipse portal release](https://projects.eclipse.org/node/7377/create-release)
+* Tag the release commit with "release/x.y.z"
 * [Bump](https://github.com/eclipse/org.eclipse.rcptt/blob/master/update_version.sh) minor release version in release branch (if not first release from that branch)
 * Merge bump commit to master. Null out bump commit if master is already working on next release. `git pull origin release/version -s ours`
 
