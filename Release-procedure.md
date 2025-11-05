@@ -25,6 +25,7 @@ cd /tmp/reports
 ```
   * Inspect /tmp/reports/p/index.html
 * [Update download page](https://github.com/eclipse-rcptt/rcptt-website/commit/852c7ef3e572aa9c3338bb478707e28e42356232)
+* Set final release date on [release page](https://projects.eclipse.org/projects/technology.rcptt/releases/2.7.1/edit) (Basics section)
 * [Create next Eclipse portal release](https://projects.eclipse.org/node/7377/create-release)
 * Tag the release commit with "release/x.y.z"
 * [Bump](https://github.com/eclipse/org.eclipse.rcptt/blob/master/update_version.sh) minor release version in release branch (if not first release from that branch)
