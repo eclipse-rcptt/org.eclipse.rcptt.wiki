@@ -12,12 +12,12 @@ cd /tmp/reports
  -application org.eclipse.oomph.p2.core.RepositoryIntegrityAnalyzer \
  -consoleLog \
  -noSplash \
- -o "cd /tmp/reports/o" \
+ -o "/tmp/reports/o" \
  -s "Vasili Gulevich" \
  -v \
- -t "cd /tmp/reports/tests" \
- -p "cd /tmp/reports/p" \
- "https://download.eclipse.org/rcptt/release/2.5.5/repository/" \
+ -t "/tmp/reports/tests" \
+ -p "/tmp/reports/p" \
+ "https://download.eclipse.org/rcptt/release/2.7.1/repository/" \
  -vmargs \
    -Dfile.encoding=UTF-8 \
    -Dorg.eclipse.emf.ecore.plugin.EcorePlugin.doNotLoadResourcesPlugin=true \
