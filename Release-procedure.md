@@ -5,25 +5,9 @@
 * [Publish release](https://ci.eclipse.org/rcptt/job/release/build)with parameters: GERRIT_REFSPEC = "refs/heads/release/version", MODE = "release"
 * Validate the update site
 ```
-rm -rt /tmp/reports
-mkdir /tmp/reports
-cd /tmp/reports
- "/Applications/Eclipse Installer.app/Contents/MacOS/eclipse-inst" \
- -application org.eclipse.oomph.p2.core.RepositoryIntegrityAnalyzer \
- -consoleLog \
- -noSplash \
- -o "/tmp/reports/o" \
- -s "Vasili Gulevich" \
- -v \
- -t "/tmp/reports/tests" \
- -p "/tmp/reports/p" \
- "https://download.eclipse.org/rcptt/release/2.7.1/repository/" \
- -vmargs \
-   -Dfile.encoding=UTF-8 \
-   -Dorg.eclipse.emf.ecore.plugin.EcorePlugin.doNotLoadResourcesPlugin=true \
-   -Xmx8g
+devenv/scripts/check_repository.sh https://download.eclipse.org/rcptt/release/2.7.3/repository/
 ```
-  * Inspect /tmp/reports/p/index.html
+  * Inspect `${TMPDIR}/*/p/index.html` (see script output for exact directory)
 * [Update download page](https://github.com/eclipse-rcptt/rcptt-website/commit/852c7ef3e572aa9c3338bb478707e28e42356232)
 * Set final release date on [release page](https://projects.eclipse.org/projects/technology.rcptt/releases/2.7.1/edit) (Basics section)
 * [Create next Eclipse portal release](https://projects.eclipse.org/node/7377/create-release)
