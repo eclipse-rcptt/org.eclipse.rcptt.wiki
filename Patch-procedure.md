@@ -3,9 +3,9 @@
   * There are no RCPTT test failures.
 * [Publish release](https://ci.eclipse.org/rcptt/job/release/build)with parameters: GERRIT_REFSPEC = "refs/heads/release/version", MODE = "release"
 * Validate the update site
-```
-devenv/scripts/check_repository.sh https://download.eclipse.org/rcptt/release/2.7.3/repository/
-```
+  ```
+  devenv/scripts/check_repository.sh https://download.eclipse.org/rcptt/release/2.7.3/repository/
+  ```
   * Inspect `${TMPDIR}/*/p/index.html` (see script output for exact directory)
 * [Update download page](https://github.com/eclipse-rcptt/rcptt-website/commit/852c7ef3e572aa9c3338bb478707e28e42356232)
   * Modify only main branch
