@@ -5,10 +5,9 @@ A second segment of version number is modified.
   * It should only reference the oldest supported PDE and its dependencies
   * It should not reference any dynamic repositories ("latest", "nightly", etc.)
   * Example: `/org.eclipse.rcptt.targets/2.5/ide.target`
-  * Do not activate is in `releng/pom.xml` yet
-* Create a maintenance branch for the release. The branch name must follow format release/<major>.<minor>. EPatch version should not be included. xample: "release/2.5".
-* Activate the target platform in a branch
-  * Skip activation commit when merging to master branch
+* Create a maintenance branch for the release. The branch name must follow format release/<major>.<minor>. EPatch version should not be included. Example: "release/2.5".
+* Switch releng/pom.xml/project/properties/eclipse-pde-repository to the oldest supported Eclipse release update site
+  * Skip he switch commit when merging to master branch
 * Wait for a [branch build](https://ci.eclipse.org/rcptt/view/active/job/Pull_requests/job/release%252F2.5/) to pass. Ensure the build passes.
   * There are no Junit test failures.
   * There are no RCPTT test failures.
