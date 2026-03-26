@@ -12,6 +12,6 @@ A second segment of version number is modified.
   * There are no Junit test failures.
   * There are no RCPTT test failures.
 * [Bump](http://web.archive.org/web/20240530232210/https://git.eclipse.org/c/rcptt/org.eclipse.rcptt.git/tree/update_version.sh) version of source base in master branch
-* [Create next Eclipse portal release](https://projects.eclipse.org/node/7377/create-release)
+* [Create next Eclipse portal release](https://projects.eclipse.org/node/7377/create-release) (x.x.0)
     Copy Project Plan/Target Environments section from the current release. (To be updated later whenever an incompatibility is detected)
 * When build is stabilized and release is deemed publish worhty follow [patch procedure](https://github.com/eclipse-rcptt/org.eclipse.rcptt/wiki/Patch-procedure) with patch version 0.
