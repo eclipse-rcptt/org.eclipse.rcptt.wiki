@@ -9,7 +9,7 @@
   * Inspect `${TMPDIR}/*/p/index.html` (see script output for exact directory)
 * [Update download page](https://github.com/eclipse-rcptt/rcptt-website/commit/852c7ef3e572aa9c3338bb478707e28e42356232)
   * Modify only main branch
-  * Master branch is updated and appears on the site automagically.
+  * Master branch is updated and appears on the site [automagically](https://ci.eclipse.org/rcptt/view/active/job/rcptt-website/job/main/).
 * Set final release date on [release page](https://projects.eclipse.org/projects/technology.rcptt/releases/2.7.1/edit) (Basics section)
 * [Create next Eclipse portal release](https://projects.eclipse.org/node/7377/create-release)
   * Copy Project Plan/Target Environments section from the current release. (To be updated later whenever an incompatibility is detected)
