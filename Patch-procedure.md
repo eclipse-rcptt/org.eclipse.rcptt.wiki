@@ -1,4 +1,4 @@
-* [Create Eclipse portal release](https://projects.eclipse.org/node/7377/create-release)
+* [Create Eclipse portal release](https://projects.eclipse.org/node/7377/create-release) if it does not exist yet.
   * Copy Project Plan/Target Environments section from the previous release of this minor version.
 * Wait for a [branch build](https://ci.eclipse.org/rcptt/view/active/job/Pull_requests/job/release%252F2.5/) to pass. Ensure the build passes.
   * There are no Junit test failures.
